@@ -1,1 +1,1 @@
-Welcome to the hotel_maneger_helper wiki!
+Вітаємо вас у WIKI  HMH (hotel_manager_helper)
