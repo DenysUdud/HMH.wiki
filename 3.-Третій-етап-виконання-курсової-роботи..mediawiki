@@ -39,7 +39,7 @@ Node Adt - абстрактий тип даних для представлен�
 *room.py (Node)
 ----
 ===Діаграма класів для реалізації необхідної структури даних===
-[[https://commons.wikimedia.org/wiki/File:Structure.pdf]]
+[[https://upload.wikimedia.org/wikipedia/commons/0/09/Structure_of_HMH_programme.png]]
 ----
 ===Діаграму класів для реалізації абстрактного типу даних===
 [[https://commons.wikimedia.org/wiki/File:Structure.pdf]] 
