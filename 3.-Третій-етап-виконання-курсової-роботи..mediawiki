@@ -37,6 +37,9 @@ Node Adt - абстрактий тип даних для представлен�
 *booking.py (DynamicArray)
 *arrays.py (Array)
 *room.py (Node)
-===Розробити діаграму класу для реалізації необхідної структури даних==
-
- 
+----
+===Діаграма класів для реалізації необхідної структури даних===
+[[https://commons.wikimedia.org/wiki/File:Array.pdf]]
+----
+===Діаграму класів для реалізації абстрактного типу даних===
+[[https://commons.wikimedia.org/wiki/File:Structure.pdf]] 
