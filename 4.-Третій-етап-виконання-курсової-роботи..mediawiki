@@ -8,11 +8,17 @@ __TOC__
 ----
 ===Результати обчислювальних експериментів===
 Результатом обчислюваних експерементів з вищевказанами параметрами стало виведення на екран наступної інформаці:
+
 📊 There is results of analysys 📊
+
 Average price: 1340
+
 The most popular price: 200
+
 Average among low prices: 796
+
 Average among high prices: 2584
+
 To see more details type 'more': more
 
 ⬇️ Lower than average price ⬇️
@@ -46,7 +52,7 @@ To see more details type 'more': more
 1552 - 1 times | 1619 - 2 times | 1648 - 1 times | 1650 - 1 times | 1651 - 1 times | 1707 - 1 times | 1779 - 1 times | 1786 - 1 times | 1795 - 1 times | 1825 - 1 times | 1850 - 1 times | 1884 - 1 times | 1913 - 1 times | 1972 - 2 times | 2002 - 1 times | 2031 - 1 times | 2201 - 2 times | 2443 - 1 times | 2472 - 2 times | 2502 - 3 times | 
 2561 - 1 times | 2590 - 1 times | 2679 - 1 times | 2708 - 1 times | 2914 - 42 times | 2943 - 2 times | 2973 - 1 times | 3297 - 1 times | 3326 - 1 times | 3503 - 3 times | 5416 - 1 times | 
 
-та графіка моди цін:
+грфік моди цін:
 [[https://upload.wikimedia.org/wikipedia/commons/8/81/Graph_-_result_HMH.png]]
  
   
